@@ -1,0 +1,6 @@
+{
+  "name": "Kişisel Gelişim RPG Simülasyonu",
+  "description": "Gerçek hayat aktivitelerini RPG dinamikleriyle birleştiren, yapay zeka destekli kişisel gelişim ve yaşam yönetim simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
